@@ -2,7 +2,7 @@ import { twMerge } from 'tailwind-merge';
 
 const Container = ({ children, className, id }) => {
   const newClassName = twMerge(
-    'max-w-6xl mx-auto px-4 lg:px-0 h-screen',
+    'max-w-6xl mx-auto px-4 lg:px-0',
     className
   );
   return (

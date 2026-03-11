@@ -1,5 +1,7 @@
 import { logo } from '../assets/index';
 import { Link } from 'react-scroll';
+// eslint-disable-next-line no-unused-vars
+import { motion } from 'motion/react';
 
 const Header = () => {
   const navigation = [
@@ -51,22 +53,29 @@ const Header = () => {
                 key={item?.title}
                 className="font-medium cursor-pointer duration-300 hover:text-teal-300 "
               >
-                <button>
+                <motion.button
+                  initial={{ y: -10, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  transition={{ duration: 0.1, delay: item?.delay }}
+                >
                   <span className="text-teal-300">
                     {item?.value && `${item.value}. `}
                   </span>
                   <span className="uppercase tracking-wide">{item?.title}</span>
-                </button>
+                </motion.button>
               </Link>
             ))}
           </div>
-          <a
+          <motion.a
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.5 }}
             href="/Resume.pdf"
             target="_blank"
             className="px-4 py-2 rounded-md font-medium text-teal-300 text-sm tracking-wider uppercase border border-teal-300 hover:bg-teal-300/10 duration-200"
           >
             Resume
-          </a>
+          </motion.a>
         </div>
       </div>
     </div>
