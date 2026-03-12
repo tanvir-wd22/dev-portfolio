@@ -5,14 +5,14 @@ import Typewriter from 'typewriter-effect';
 
 const Banner = () => {
   const stringsArray = [
-    'I build things for the web',
-    'Passionate web developer',
-    'Enthusiastic about linux',
+    'Building scalable web applications',
+    'Mern stack web developer',
+    'Ultra paranoid linux user',
   ];
   return (
     <Container
       id="home"
-      className=" py-10 sm:py-24 flex flex-col gap-4 lg:gap-8 sm:px-10 xl:px-4"
+      className="py-10 sm:py-20 flex flex-col gap-4 lg:gap-8 sm:px-10 xl:px-4"
     >
       <motion.h3
         initial={{ y: 10, opacity: 0 }}
@@ -46,10 +46,10 @@ const Banner = () => {
         transition={{ duration: 0.5, delay: 0.8 }}
         className="sm:max-w-2xl text-slate-400 font-medium leading-7 text-justify"
       >
-        I am a web developer with 2+ years of experience in React. I have a
-        strong foundation in front-end & back-end development and am skilled in
-        creating user-friendly and responsive web applications using React and
-        its ecosystem
+        MERN stack developer with a few years of experience in React, skilled in
+        building responsive, user-friendly web applications. Strong foundation
+        in both front-end and back-end development, with expertise in delivering
+        scalable solutions using the React ecosystem.
       </motion.p>
       <a
         href="https://github.com/tanvir-wd22"

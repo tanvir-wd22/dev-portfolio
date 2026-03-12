@@ -1,4 +1,4 @@
-import { logo } from '../assets/index';
+import logo  from '../assets/logo.png';
 import { Link } from 'react-scroll';
 // eslint-disable-next-line no-unused-vars
 import { motion } from 'motion/react';
@@ -7,8 +7,8 @@ const Header = () => {
   const navigation = [
     { title: 'Home', link: 'home', value: '' },
     {
-      title: 'About',
-      link: 'about',
+      title: 'Skills',
+      link: 'skills',
       value: '01',
       delay: 0.1,
     },
